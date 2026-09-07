@@ -1,23 +1,23 @@
 export const MODULES = {
   bookings: {
-    label: 'Bookings & Calendar',
+    label: 'Agenda',
     description: 'Appointments, schedule, staff assignments',
   },
   crm: {
-    label: 'CRM & Clients',
+    label: 'Clientes',
     description: 'Client cards, visit history, tags and notes',
   },
   pos: {
-    label: 'POS & Checkout',
+    label: 'PDV / Caixa',
     description: 'Sales, payments, receipts',
   },
   inventory: {
-    label: 'Inventory',
+    label: 'Estoque',
     description: 'Stock, products, low-stock alerts',
   },
   notifications: {
-    label: 'Notifications',
-    description: 'Telegram, WhatsApp, Viber, Email reminders',
+    label: 'Lembretes',
+    description: 'WhatsApp, Telegram, Email reminders',
   },
 } as const
 

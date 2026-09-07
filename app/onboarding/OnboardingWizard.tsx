@@ -56,11 +56,9 @@ export function OnboardingWizard({ initialSlug, initialName, isSaas, rootDomain 
   const businessTypes = [
     { value: 'salon', label: t('businessTypes.salon') },
     { value: 'barbershop', label: t('businessTypes.barbershop') },
-    { value: 'auto_repair', label: t('businessTypes.auto_repair') },
-    { value: 'cafe', label: t('businessTypes.cafe') },
     { value: 'dental', label: t('businessTypes.dental') },
-    { value: 'fitness', label: t('businessTypes.fitness') },
     { value: 'massage', label: t('businessTypes.massage') },
+    { value: 'fitness', label: t('businessTypes.fitness') },
     { value: 'other', label: t('businessTypes.other') },
   ]
 

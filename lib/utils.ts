@@ -60,10 +60,10 @@ export function slugify(text: string): string {
 }
 
 export function getTenantSlug(hostname: string): string | null {
-  // salon-maya.trypronto.app → salon-maya
+  // studio.servicos.syncchain.local → studio
   // localhost:3000 → null (dev mode)
   const parts = hostname.split('.')
-  if (parts.length >= 3 && parts[1] === 'trypronto') {
+  if (parts.length >= 4 && parts[1] === 'servicos' && parts[2] === 'syncchain') {
     return parts[0]
   }
   return null

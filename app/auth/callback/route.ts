@@ -60,6 +60,10 @@ export async function GET(request: Request) {
             owner_id: data.user.id,
             name: businessName,
             slug,
+            timezone: 'America/Sao_Paulo',
+            currency: 'BRL',
+            brand_color: '#0a4a5a',
+            notification_language: 'pt',
           })
           .select('id')
           .single()

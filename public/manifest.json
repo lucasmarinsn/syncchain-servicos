@@ -1,13 +1,13 @@
 {
-  "name": "Pronto — Business Management",
-  "short_name": "Pronto",
-  "description": "POS · CRM · Inventory · Booking for service businesses",
+  "name": "SyncChain Serviços",
+  "short_name": "Serviços",
+  "description": "Agenda, clientes, PDV e lembretes para salão, barbearia, clínica e estética",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#2563eb",
+  "background_color": "#eef2f4",
+  "theme_color": "#0a4a5a",
   "orientation": "any",
-  "lang": "en",
+  "lang": "pt-BR",
   "icons": [
     {
       "src": "/icons/icon-192.png",
@@ -30,23 +30,23 @@
   ],
   "shortcuts": [
     {
-      "name": "POS Terminal",
-      "short_name": "POS",
-      "description": "Quick checkout — complete a sale in 3 clicks",
+      "name": "Caixa / PDV",
+      "short_name": "PDV",
+      "description": "Checkout rápido de serviços e produtos",
       "url": "/pos",
       "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
     },
     {
-      "name": "Booking Calendar",
-      "short_name": "Book",
-      "description": "View and manage appointments",
+      "name": "Agenda",
+      "short_name": "Agenda",
+      "description": "Ver e gerenciar horários",
       "url": "/booking",
       "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
     },
     {
-      "name": "Clients",
-      "short_name": "CRM",
-      "description": "Client list and history",
+      "name": "Clientes",
+      "short_name": "Clientes",
+      "description": "Ficha e histórico do cliente",
       "url": "/crm",
       "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
     }

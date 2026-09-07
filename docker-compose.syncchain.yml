@@ -1,0 +1,45 @@
+# SyncChain Serviços — Docker Compose (self-hosted)
+# Requer .env com credenciais Supabase (ver .env.example).
+# Uso: docker compose -f docker-compose.syncchain.yml up -d --build
+
+services:
+  migrate:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: syncchain-servicos:local
+    container_name: syncchain-servicos-migrate
+    command: node /app/scripts/migrate.js
+    env_file:
+      - .env
+    environment:
+      - NODE_ENV=production
+    restart: 'no'
+
+  syncchain-servicos:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: syncchain-servicos:local
+    container_name: syncchain-servicos
+    restart: unless-stopped
+    ports:
+      - '3000:3000'
+    env_file:
+      - .env
+    environment:
+      - NODE_ENV=production
+      - NEXT_PUBLIC_DEPLOYMENT_MODE=selfhosted
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ['CMD', 'wget', '-qO-', 'http://127.0.0.1:3000/api/health']
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+networks:
+  default:
+    name: syncchain_servicos

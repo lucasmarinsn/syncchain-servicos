@@ -7,23 +7,21 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Pronto — Business Management for Service SMBs',
+  title: 'SyncChain Serviços — Agenda, clientes e caixa',
   description:
-    'Self-hosted POS, CRM, Inventory & Omnichannel Notifications. Your data, your server. Zero commission. One command install.',
+    'Agenda, clientes, PDV e lembretes para salão, barbearia, clínica e estética. Seus dados, seu servidor.',
   keywords: [
-    'open source POS',
-    'self-hosted CRM',
-    'appointment booking',
-    'Telegram notifications',
-    'salon management software',
-    'small business management',
+    'agenda salão',
+    'PDV estética',
+    'gestão barbearia',
+    'lembrete WhatsApp',
+    'SyncChain Serviços',
   ],
-  // PWA
   manifest: '/site.webmanifest',
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: 'Pronto',
+    title: 'SyncChain Serviços',
   },
   formatDetection: {
     telephone: false,
@@ -37,16 +35,16 @@ export const metadata: Metadata = {
     apple: '/apple-touch-icon.png',
   },
   openGraph: {
-    images: [{ url: 'https://trypronto.app/og-image.png', width: 1200, height: 630 }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    images: ['https://trypronto.app/og-image.png'],
+    images: ['/og-image.png'],
   },
 }
 
 export const viewport: Viewport = {
-  themeColor: '#2563eb',
+  themeColor: '#0a4a5a',
   width: 'device-width',
   initialScale: 1,
   minimumScale: 1,

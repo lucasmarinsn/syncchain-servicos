@@ -32,6 +32,12 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local script deps / tunnel logs (not part of the app)
+/scripts/node_modules/
+/scripts/tunnel.*.log
+/scripts/*.err.log
+/scripts/*.out.log
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

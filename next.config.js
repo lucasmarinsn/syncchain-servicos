@@ -39,15 +39,18 @@ const withNextIntl = createNextIntlPlugin('./i18n/request.ts')
 // actions work when the app is deployed on a custom domain.
 const appUrl = process.env.NEXT_PUBLIC_APP_URL ?? ''
 const appHost = appUrl ? appUrl.replace(/^https?:\/\//, '').replace(/\/$/, '') : null
-const allowedOrigins = ['localhost:3000', '*.trypronto.app']
+const allowedOrigins = ['localhost:3000', '*.trypronto.app', '*.trycloudflare.com', '*.vercel.app']
 if (appHost && !allowedOrigins.includes(appHost)) {
   allowedOrigins.push(appHost)
 }
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  output: 'standalone', // required for Docker multi-stage build
+  // Docker needs standalone; Vercel Hobby must NOT use it.
+  ...(process.env.VERCEL ? {} : { output: 'standalone' }),
   agentRules: false, // repo has no CLAUDE.md convention; don't let Next scaffold one
+  // Cloudflare quick tunnels (demo / share links)
+  allowedDevOrigins: ['*.trycloudflare.com'],
   experimental: {
     serverActions: {
       allowedOrigins,

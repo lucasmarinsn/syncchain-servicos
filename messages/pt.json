@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Pronto — Gestão empresarial para negócios de serviços",
-    "description": "PDV, CRM, Estoque e Notificações omnicanal. Seus dados, seu servidor. Sem comissões. Instalação em um comando."
+    "title": "SyncChain Serviços — Agenda, clientes e caixa para salão e clínica",
+    "description": "PDV, clientes, estoque e lembretes. Seus dados, seu servidor. Sem comissão de marketplace."
   },
   "brand": {
-    "name": "Pronto",
-    "tagline": "Gestão empresarial · Sem comissões"
+    "name": "SyncChain Serviços",
+    "tagline": "Agenda · Clientes · Caixa · Lembretes"
   },
   "nav": {
     "pricing": "Preços",
@@ -16,24 +16,24 @@
   "landing": {
     "badge": "Código aberto · Licença MIT · Docker em um comando",
     "headline": "Gestão empresarial para negócios de serviços",
-    "subheadline": "PDV · CRM · Estoque · Agendamentos · Notificações omnicanal.",
-    "pitch": "Seus dados, seu servidor. Sem comissões.",
+    "subheadline": "PDV · Clientes · Estoque · Agendamentos · Lembretes.",
+    "pitch": "Seus dados, seu servidor. Sem comissões de marketplace.",
     "ctaPrimary": "Começar grátis",
     "ctaGithub": "Ver no GitHub",
-    "featuresHeading": "Tudo que você precisa, nada a mais",
+    "featuresHeading": "Tudo que o salão precisa no dia a dia",
     "features": {
       "pos": "PDV / Caixa — 3 cliques para concluir uma venda",
-      "crm": "CRM — histórico completo do cliente em 1 segundo",
+      "crm": "Clientes — histórico completo em 1 segundo",
       "inventory": "Estoque com alertas de estoque baixo",
       "booking": "Calendário + agendamento online sem cadastro",
-      "notifications": "Notificações por Telegram e Viber (grátis)",
-      "hosting": "SaaS multilocatário ou auto-hospedado com Docker"
+      "notifications": "Lembretes por WhatsApp, Telegram e e-mail",
+      "hosting": "Auto-hospedado com Docker ou nuvem SyncChain"
     },
     "pricingHeading": "Preços simples e transparentes",
     "pricingSubheading": "Ou hospede gratuitamente —",
     "pricingSubheadingLink": "clone no GitHub",
     "mostPopular": "Mais popular",
-    "footer": "Pronto © 2026 · Licença MIT",
+    "footer": "SyncChain Serviços © 2026 · Licença MIT (base Pronto)",
     "plans": {
       "free": {
         "name": "Grátis",
@@ -81,7 +81,7 @@
       "heading": "Crie sua conta",
       "subheading": "Plano gratuito para sempre · Sem cartão de crédito",
       "businessNameLabel": "Nome do negócio",
-      "businessNamePlaceholder": "Salão da Maya",
+      "businessNamePlaceholder": "Studio Lili Bartz",
       "emailLabel": "E-mail",
       "emailPlaceholder": "voce@exemplo.com",
       "passwordLabel": "Senha",
@@ -122,7 +122,7 @@
     }
   },
   "onboarding": {
-    "logo": "Pronto",
+    "logo": "SyncChain Serviços",
     "intro": "Configure seu negócio em 3 passos",
     "steps": {
       "businessType": "Tipo de negócio",
@@ -130,24 +130,21 @@
       "notifications": "Notificações"
     },
     "businessTypes": {
-      "salon": "💇 Beleza / Salão",
+      "salon": "💅 Unhas / estética / salão",
       "barbershop": "✂️ Barbearia",
-      "auto_repair": "🔧 Oficina mecânica",
-      "cafe": "☕ Café / Restaurante",
-      "dental": "🦷 Clínica odontológica",
-      "fitness": "💪 Fitness / Academia",
+      "dental": "🦷 Clínica / estética",
       "massage": "💆 Massagem / Spa",
-      "shop": "🏪 Loja / Quiosque",
+      "fitness": "💪 Fitness / Academia",
       "other": "🏢 Outro"
     },
     "step0": {
       "heading": "Conte-nos sobre seu negócio",
       "subheading": "Vamos personalizar a configuração para você",
       "bizNameLabel": "Nome do negócio *",
-      "bizNamePlaceholder": "Salão da Maya",
+      "bizNamePlaceholder": "Studio Lili Bartz",
       "businessTypeLabel": "Tipo de negócio",
       "continue": "Continuar",
-      "slugLabel": "Sua URL no Pronto",
+      "slugLabel": "Sua URL no SyncChain Serviços",
       "slugHint": "Letras minúsculas, números e hífens · 3–30 caracteres",
       "slugChecking": "Verificando…",
       "slugAvailable": "Disponível ✓",
@@ -159,7 +156,7 @@
       "heading": "Adicione seu primeiro serviço",
       "subheading": "Você pode adicionar mais depois em Configurações",
       "serviceNameLabel": "Nome do serviço *",
-      "serviceNamePlaceholder": "Ex.: Corte de cabelo, Troca de óleo…",
+      "serviceNamePlaceholder": "Ex.: Manicure, Pedicure, Blindagem…",
       "priceLabel": "Preço *",
       "durationLabel": "Duração (min)",
       "back": "Voltar",
@@ -167,7 +164,7 @@
       "continue": "Continuar"
     },
     "checklist": {
-      "title": "Começar com o Pronto",
+      "title": "Começar com SyncChain Serviços",
       "progress": "{done} de {total} concluído",
       "step1": "Perfil do negócio criado",
       "step2": "Adicione seu primeiro serviço",
@@ -332,7 +329,7 @@
     "moreActions": "Mais ações",
     "import": {
       "title": "Importar produtos",
-      "uploadHint": "Tem uma lista de preços do fornecedor em Excel ou CSV? Envie diretamente — o Pronto detectará as colunas automaticamente.",
+      "uploadHint": "Tem uma lista de preços do fornecedor em Excel ou CSV? Envie diretamente — o SyncChain Serviços detectará as colunas automaticamente.",
       "dropzone": "Arraste o arquivo aqui ou clique para buscar",
       "dropzoneFormats": ".xlsx  ·  .xls  ·  .csv",
       "orSeparator": "ou",
@@ -762,7 +759,7 @@
           "description": "Consultas, agenda, atribuição de pessoal"
         },
         "crm": {
-          "label": "CRM e Clientes",
+          "label": "Clientes",
           "description": "Fichas de clientes, histórico de visitas, tags e notas"
         },
         "pos": {
@@ -927,7 +924,7 @@
   },
   "feedback": {
     "heading": "Compartilhe sua opinião",
-    "subheading": "Ajude-nos a melhorar o Pronto",
+    "subheading": "Ajude-nos a melhorar SyncChain Serviços",
     "placeholder": "O que você acha?",
     "placeholderGood": "O que você mais gosta?",
     "placeholderBad": "O que não está funcionando?",
@@ -935,7 +932,7 @@
     "submit": "Enviar",
     "sending": "Enviando…",
     "thanks": "Obrigado pelo seu feedback!",
-    "thanksSub": "Isso nos ajuda a melhorar o Pronto.",
+    "thanksSub": "Isso nos ajuda a melhorar SyncChain Serviços.",
     "close": "Fechar"
   },
   "clientDetail": {

@@ -1,0 +1,20 @@
+SyncChain Serviços
+==================
+
+This product is derived from Pronto (https://github.com/SGrappelli/pronto),
+an open-source booking, CRM & POS platform released under the MIT License.
+
+Copyright (c) 2026 Pronto Contributors
+Copyright (c) 2026 SyncChain
+
+The original MIT license text is preserved in the LICENSE file at the root of
+this repository. SyncChain-specific branding, documentation, and packaging
+may be added on top of the Pronto codebase; code derived from Pronto remains
+under the MIT terms above.
+
+Upstream project: Pronto
+Upstream repository: https://github.com/SGrappelli/pronto
+
+Note: the in-app "Clients" module (historically labeled CRM in Pronto) is the
+establishment's client history. SyncChain commercial CRM is tryCRM — a
+separate product.

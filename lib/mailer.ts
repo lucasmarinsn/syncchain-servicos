@@ -84,10 +84,10 @@ export async function sendMail(msg: MailMessage): Promise<{ id?: string; error?:
 
 /** FROM-адрес из env, с разумным дефолтом.
  *  Если передан businessName — заменяет display name на имя бизнеса:
- *  "Pronto <noreply@...>" → "Ananda <noreply@...>"
+ *  "SyncChain Serviços <noreply@...>" → "Studio Lili Bartz <noreply@...>"
  */
 export function getFromAddress(businessName?: string): string {
-  const base = process.env.RESEND_FROM_EMAIL ?? process.env.SMTP_FROM ?? 'Pronto <noreply@trypronto.app>'
+  const base = process.env.RESEND_FROM_EMAIL ?? process.env.SMTP_FROM ?? 'SyncChain Serviços <noreply@syncchain.local>'
   if (!businessName) return base
   // Заменяем всё до '<' на имя бизнеса, сохраняя email-адрес
   return base.replace(/^[^<]*</, `${businessName} <`)

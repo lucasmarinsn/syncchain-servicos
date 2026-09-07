@@ -25,7 +25,7 @@ function layout(businessName: string, body: string): string {
       <td align="center">
         <table width="560" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:12px;border:1px solid #e5e7eb;overflow:hidden;">
           <tr>
-            <td style="background:#2563eb;padding:20px 32px;">
+            <td style="background:#0a4a5a;padding:20px 32px;">
               <span style="color:#ffffff;font-size:20px;font-weight:700;">${businessName}</span>
             </td>
           </tr>
@@ -37,7 +37,7 @@ function layout(businessName: string, body: string): string {
           <tr>
             <td style="background:#f9fafb;padding:16px 32px;border-top:1px solid #e5e7eb;">
               <p style="margin:0;font-size:12px;color:#9ca3af;">
-                Powered by <a href="${APP_URL}" style="color:#2563eb;text-decoration:none;">Pronto</a>
+                Powered by <a href="${APP_URL}" style="color:#0a4a5a;text-decoration:none;">SyncChain Serviços</a>
               </p>
             </td>
           </tr>

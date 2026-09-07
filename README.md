@@ -1,6 +1,16 @@
 🌍 **English** | [Español](docs/README.es.md) | [Português](docs/README.pt.md)
 
-# Pronto
+# SyncChain Serviços
+
+**Fork SyncChain** do [Pronto](https://github.com/SGrappelli/pronto) (MIT) — agenda, clientes, PDV e lembretes para salão, barbearia, clínica, estética e spa.
+
+- Subir: `Iniciar SyncChain Serviços.bat` ou `docker compose -f docker-compose.syncchain.yml up -d --build`
+- Créditos upstream: ver `LICENSE` + `NOTICE`
+- CRM comercial SyncChain = **tryCRM** (o módulo in-app é **Clientes**)
+
+---
+
+# Pronto (upstream)
 
 Open-source business management for service businesses and retail shops.  
 Self-hosted via Docker or cloud at [trypronto.app](https://trypronto.app)
